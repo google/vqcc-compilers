@@ -1,4 +1,22 @@
+<!--
+ Copyright 2026 Google LLC
+
+ Licensed under the Apache License, Version 2.0 (the "License");
+ you may not use this file except in compliance with the License.
+ You may obtain a copy of the License at
+
+     https://www.apache.org/licenses/LICENSE-2.0
+
+ Unless required by applicable law or agreed to in writing, software
+ distributed under the License is distributed on an "AS IS" BASIS,
+ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ See the License for the specific language governing permissions and
+ limitations under the License.
+-->
+
 # VQCC Reversible Circuit Compilers
+
+> **Disclaimer & Maintenance Status**: This repository is an **independent competition submission** for the [Google Quantum AI Verifiable Quantum Circuit Compilation (VQCC) challenge](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation). It is **not** an official Google Quantum AI baseline, product, or endorsement. This repository is actively maintained only through the competition close on **January 20, 2027**, after which it is planned to be archived (or moved to a personal fork under the Apache 2.0 license).
 
 Clean-room reversible quantum circuit compilers, bit-sliced classical verifiers,
 and Kickmix (`.kmx`) export utilities targeting the three benchmarks of the
